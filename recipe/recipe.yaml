@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.11.0.20261215"
+  version: "0.11.0.20261220"
 
 package:
   name: types-parsimonious
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/t/types-parsimonious/types_parsimonious-${{ version }}.tar.gz
-  sha256: 6cf8df806cf4d79c547fc03a3fdefd9cb76d7da43a80329c5514a4e1c4825074
+  sha256: d002b22b2eb3451acddda68e372ef2d5bff11bee5c3214aed1d24a8c361fc86b
 
 build:
   number: 0
