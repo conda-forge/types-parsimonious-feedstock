@@ -9,7 +9,7 @@ package:
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/t/types-parsimonious/types_parsimonious-${{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/t/types-parsimonious/types_parsimonious-${{ version }}.tar.gz
   sha256: b018ed97e830f16d333579934627071cb55eb263088bd3bd4c95902ca1155f05
 
 build:
@@ -32,6 +32,12 @@ tests:
       site_packages:
         - types_parsimonious-${{ version }}.dist-info/**
         - parsimonious-stubs/*.{toml,pyi,typed}
+  - python:
+      imports: []
+      pip_check: true
+      python_version:
+        - ${{ python_min }}.*
+        - ${{ python_check_max }}.*
   - requirements:
       run:
         - mypy
